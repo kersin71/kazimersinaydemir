@@ -1,0 +1,31 @@
+h1{
+    font-style: oblique;
+    color: gray;
+    border-bottom: 1px solid aqua;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #f1f1f1;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+
+li a:hover {
+  background-color: #555555;
+  color: white;
+}
+
+
+.active {
+  background-color: #04AA6D;
+  color: white;
+}
