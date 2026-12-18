@@ -1,0 +1,165 @@
+/* Temel sayfa ayarları */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    background: #f5f3ef;
+    line-height: 1.6;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+img {
+    display: block;
+    width: 100%;
+}
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Üst menü */
+header {
+    background: #202d35;
+    color: white;
+    padding: 17px 0;
+}
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.logo {
+    color: #e7bd83;
+    font-size: 25px;
+    font-weight: bold;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+nav a {
+    font-size: 14px;
+}
+nav a:hover {
+    color: #e7bd83;
+}
+
+/* Ana sayfa görsel alanı */
+.hero {
+    min-height: 390px;
+    padding: 85px 0;
+    color: white;
+    background: linear-gradient(rgba(20, 35, 42, .55), rgba(20, 35, 42, .55)),
+                url("images/ankara-kalesi.webp") center/cover;
+}
+.hero h1 {
+    max-width: 650px;
+    margin: 0 0 15px;
+    font-size: 43px;
+    line-height: 1.2;
+}
+.hero p {
+    max-width: 600px;
+}
+.button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 18px;
+    color: #202d35;
+    background: #e7bd83;
+    border-radius: 4px;
+}
+
+/* Sayfa başlıkları ve içerik */
+section {
+    padding: 38px 0;
+}
+h2 {
+    margin-top: 0;
+    color: #263b45;
+}
+.page-title {
+    padding: 34px 0;
+    background: #dce5e4;
+}
+.page-title h1 {
+    margin: 0;
+    color: #263b45;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card {
+    width: calc(33.333% - 14px);
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e3dfd7;
+}
+.card img {
+    height: 190px;
+    object-fit: cover;
+}
+.card-content {
+    padding: 16px;
+}
+.card h3 {
+    margin-top: 0;
+    color: #263b45;
+}
+.card a {
+    color: #8b5c2d;
+    font-weight: bold;
+}
+.content-box {
+    margin: 24px 0;
+    padding: 24px;
+    background: white;
+}
+.content-image {
+    max-height: 390px;
+    margin: 18px 0;
+    object-fit: cover;
+}
+.photo-caption {
+    margin-top: -12px;
+    color: #68777c;
+    font-size: 13px;
+}
+footer {
+    margin-top: 30px;
+    padding: 18px;
+    color: white;
+    background: #202d35;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Telefon ve tablet ekranları */
+@media (max-width: 700px) {
+    .header-content {
+        display: block;
+    }
+    nav {
+        margin-top: 14px;
+        gap: 12px;
+    }
+    .hero {
+        padding: 65px 0;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+    .card {
+        width: 100%;
+    }
+}
